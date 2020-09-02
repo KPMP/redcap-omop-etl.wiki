@@ -29,3 +29,14 @@ Return a pseudorandom time by calculating the time duration between the input ti
 <dt>Biopsy date (issue: cannot shift dates for non-biopsied participants)</dt>
 <dt>Add a datetime to the new_participant form that gets set on first open, has no meaning. If we could include in data lake then ehr could also use but could be point of data leak.</dt>
 </dl>
+
+When shifting years there is a risk to exposing info about the date shift. 
+
+Options:
+interval = (actual date Y - ref X)
+shifted dates = produce interval, shift dates by interval
+
+ 
+
+
+
