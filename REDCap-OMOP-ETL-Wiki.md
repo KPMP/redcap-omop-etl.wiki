@@ -8,9 +8,9 @@ Return a pseudorandom time by calculating the time duration between the input ti
 ### Input Parameters
 <dl>
   <dt>inputdatetime</dt>
-  <dd>The datetime data we want to transform. Should be a <b><em>datetime.date</em></b> or a <b><em>datetime.datetime</em></b> object.</dd>
+  <dd>The datetime data we want to transform. Should be a <b><em>datetime.date</em></b> or a <b><em>datetime.datetime</em></b> object. Note: We will have all of the following types (date, datetime, datetime with seconds, year, month+year (two combined fields))</dd>
   <dt>startingdatetime</dt>
-  <dd>A random date we set in the config file, as the starting time of the transformation, in <b><em>datetime.date</em></b> format.</dd>
+  <dd>A reference date we set in the config file, as the starting time of the transformation, in <b><em>datetime.datetime</em></b> format.</dd>
 </dl>
 
 ### Output
@@ -19,4 +19,13 @@ Return a pseudorandom time by calculating the time duration between the input ti
   <dd>The duration which equals to the difference between the <b><em>startingdatetime</em></b> and the <b><em>inputdatetime</em></b>, in <b><em>datetime.timedelta</em></b> format.</dd>
   <dt>granularity</dt>
   <dd>A <b><em>string</em></b> indicates the lowest level of the time unit of the <b><em>inputdatetime</em></b>.</dd>
+</dl>
+
+### Possible reference dates
+
+<dl>
+<dt>Birth date (issue: could imply something about age)</dt>
+<dt>Consent date (issue: participant could be re-consented if lag between)</dt>
+<dt>Biopsy date (issue: cannot shift dates for non-biopsied participants)</dt>
+<dt>Add a datetime to the new_participant form that gets set on first open, has no meaning</dt>
 </dl>
