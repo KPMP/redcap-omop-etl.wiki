@@ -10,7 +10,7 @@ Return a pseudorandom time by calculating the time duration between the input ti
   <dt>inputdatetime</dt>
   <dd>The datetime data we want to transform. Should be a <b><em>datetime.date</em></b> or a <b><em>datetime.datetime</em></b> object. Note: We will have all of the following types (date, datetime, datetime with seconds, year, month+year (two combined fields))</dd>
   <dt>startingdatetime</dt>
-  <dd>A reference date we set in the config file, as the starting time of the transformation, in <b><em>datetime.datetime</em></b> format.</dd>
+  <dd>A reference date from the participant record that we define, as the starting time of the transformation, in <b><em>datetime.datetime</em></b> format.</dd>
 </dl>
 
 ### Output
@@ -24,8 +24,8 @@ Return a pseudorandom time by calculating the time duration between the input ti
 ### Possible reference dates
 
 <dl>
-<dt>Birth date (issue: could imply something about age)</dt>
+<dt>Birth date (issue: could imply something about age, bonus: allows for shifting in ehr without crosswalk)</dt>
 <dt>Consent date (issue: participant could be re-consented if lag between)</dt>
 <dt>Biopsy date (issue: cannot shift dates for non-biopsied participants)</dt>
-<dt>Add a datetime to the new_participant form that gets set on first open, has no meaning</dt>
+<dt>Add a datetime to the new_participant form that gets set on first open, has no meaning. If we could include in data lake then ehr could also use but could be point of data leak.</dt>
 </dl>
