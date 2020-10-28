@@ -28,6 +28,7 @@ Return a pseudorandom time by calculating the time duration between the input ti
 <dt>Consent date (issue: participant could be re-consented if lag between)</dt>
 <dt>Biopsy date (issue: cannot shift dates for non-biopsied participants)</dt>
 <dt>Add a datetime to the new_participant form that gets set on first open, has no meaning. If we could include in data lake then ehr could also use but could be point of data leak.</dt>
+<dt>Use the latest timestamp that do the etl. Pros: 1. This time will be late than anytime stored in the datalake, which is easier to process (timedelta calculation only support a later time subtracting the earlier one) 2. It won't tell the invader anything if data leak.</dt>
 </dl>
 
 When shifting years there is a risk to exposing info about the date shift. 
