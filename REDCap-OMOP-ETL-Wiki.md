@@ -40,7 +40,8 @@ shifted dates = produce interval, shift dates by interval
 ### Method Description
 We declare a random anchor date and assign a date in the patients’ clinical survey data as the reference date, and calculate the time duration between the anchor date and the reference date first. Then we use this date interval to create a time shift for all identifiable time data. In other words, all the reference dates will be shifted to the anchor date by this method. We think this approach to be the best because it enables an individual de-identification patient by patient, which could maximally avoid identity theft when a breach happens.
 
- 
-
-
+| Anchor_date             | Date_transform | Participant_dob | Sample_date             | Sample_date_transformed |
+| ----------------------- | -------------- | --------------- | ----------------------- | ----------------------- |
+| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 2020-02-01 15:03:10.000 | 1965-09-26 15:03:10.000 |
+| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 1974-05-08              | 1920-01-01              |
 
