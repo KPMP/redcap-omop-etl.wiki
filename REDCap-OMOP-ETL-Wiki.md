@@ -44,12 +44,12 @@ This approach enables a repeatable individual de-identification patient by patie
 
 Examples:
 
-| Anchor_date             | Date_transform | Participant_dob | Sample_date             | Sample_date_transformed | Transform type          |
+| Anchor_date             | Date_transform | Participant_dob | Sample_date             | Sample_date_transformed | Date type               |
 | :---------------------: | :------------: | :-------------: | :---------------------: | :---------------------: | :---------------------: |
-| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 2020-02-01 15:03:10.000 | 1965-09-26 15:03:10.000 |TransformDateTimeSeconds |
-| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 1974-05-08              | 1920-01-01              |TransformDate            |
-| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 2019-10-04 16:54        | 1987-05-25 16:54        |TransformDateTime        |
-| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 2017                    | 1964                    |TransformDateYear        |
+| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 2020-02-01 15:03:10.000 | 1965-09-26 15:03:10.000 |DateTimeSeconds          |
+| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 1974-05-08              | 1920-01-01              |Date                     |
+| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 2019-10-04 16:54        | 1987-05-25 16:54        |DateTime                 |
+| 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 2017                    | 1964                    |DateYear                 |
 
 More examples for each date time (Year, Date, Datetime, DatetimeSeconds) with an anchor date of 1920-01-01:
 
