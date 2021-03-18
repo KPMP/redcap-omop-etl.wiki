@@ -51,18 +51,22 @@ Examples:
 
 More examples for each date time (Year, Date, Datetime, DatetimeSeconds) with an anchor date of 1920-01-01:
 
-Example A, reference date of 1956-03-01
-1956-03-01 transformed: 1920-01-01
-2017 transformed: 1981
-2019-01-01 transformed: 1982-11-02
-2019-04-02 08:43 transformed: 1983-02-01 08:43
-2019-08-03 09:27:22 transformed: 1983-06-04 09:27:22
+Example A, reference date of 1956-03-01:
+| Type           | Original_value        | Transformed_value   |
+| :------------: | :-------------------: | :-----------------: |
+| Date           | 1956-03-01            | 1920-01-01          |
+| Year           | 2017                  | 1981                |
+| Date           | 2019-01-01            | 1982-11-02          |
+| Datetime       | 2019-04-02 08:43      | 1983-02-01 08:43    |
+| DateimeSeconds | 2019-08-03 09:27:22   | 1983-06-04 09:27:22 |
 
-Example B, reference date of 1972-02-05
-1972-02-05 transformed: 1920-01-01
-2017 transformed: 1964
-2014-03-05 transformed: 1962-01-29
-2019-05-15 10:56 transformed: 1967-04-10 10:56
-2019-05-21 09:58:14 transformed: 1967-04-16 09:58:14
+Example B, reference date of 1972-02-05:
+| Type           | Original_value        | Transformed_value   |
+| :------------: | :-------------------: | :-----------------: |
+| Date           | 1972-02-05            | 1920-01-01          |
+| Year           | 2017                  | 1964                |
+| Date           | 2014-03-05            | 1962-01-29          |
+| Datetime       | 2019-05-15 10:56      | 1967-04-10 10:56    |
+| DateimeSeconds | 2019-05-21 09:58:14   | 1967-04-16 09:58:14 |
 
 Risks: TBD
