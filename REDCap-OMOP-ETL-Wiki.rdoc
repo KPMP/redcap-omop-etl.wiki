@@ -38,10 +38,31 @@ interval = (actual date Y - ref X)
 shifted dates = produce interval, shift dates by interval
 
 ### Method Description
-We declare a random anchor date and assign a date in the patients’ clinical survey data as the reference date, and calculate the time duration between the anchor date and the reference date first. Then we use this date interval to create a time shift for all identifiable time data. In other words, all the reference dates will be shifted to the anchor date by this method. We think this approach to be the best because it enables an individual de-identification patient by patient, which could maximally avoid identity theft when a breach happens.
+We declare a random anchor date to be used for all participants. We then assign a specific date field in the patients’ clinical survey data as the reference date. The same reference date field is used for all participants. We then calculate the time duration between the anchor date and the reference date and this value is used as the transform (date shift) for all dates/times for that participant.  
+
+This approach enables a repeatable individual de-identification patient by patient, which could help avoid identity theft when a breach happens. All date/datetimes keep the same level of precision as when originally collected.
+
+Examples:
 
 | Anchor_date             | Date_transform | Participant_dob | Sample_date             | Sample_date_transformed |
 | :---------------------: | :------------: | :-------------: | :---------------------: | :---------------------: |
 | 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 2020-02-01 15:03:10.000 | 1965-09-26 15:03:10.000 |
 | 1920-01-01 00:00:00.000 | -19851         | 1974-05-08      | 1974-05-08              | 1920-01-01              |
 
+More examples for each date time (Year, Date, Datetime, DatetimeSeconds) with an anchor date of 1920-01-01:
+
+Example A, reference date of 1956-03-01
+1956-03-01 transformed: 1920-01-01
+2017 transformed: 1981
+2019-01-01 transformed: 1982-11-02
+2019-04-02 08:43 transformed: 1983-02-01 08:43
+2019-08-03 09:27:22 transformed: 1983-06-04 09:27:22
+
+Example B, reference date of 1972-02-05
+1972-02-05 transformed: 1920-01-01
+2017 transformed: 1964
+2014-03-05 transformed: 1962-01-29
+2019-05-15 10:56 transformed: 1967-04-10 10:56
+2019-05-21 09:58:14 transformed: 1967-04-16 09:58:14
+
+Risks: TBD
