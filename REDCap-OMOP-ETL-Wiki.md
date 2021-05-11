@@ -3,7 +3,7 @@
 ## *Classmethod* datetime_transformation(inputdatetime, startingdatetime)
 
 ### Usage
-Return a pseudorandom time by calculating the time duration between the input time and a preset time.
+Return a shifted, de-identified time by calculating the time duration between the input time and a preset time.
 
 ### Input Parameters
 <dl>
