@@ -21,7 +21,7 @@ Return a pseudorandom time by calculating the time duration between the input ti
   <dd>A <b><em>string</em></b> indicates the lowest level of the time unit of the <b><em>inputdatetime</em></b>.</dd>
 </dl>
 
-### Possible reference dates
+### Possible reference dates considered
 
 <dl>
 <dt>Birth date (issue: could imply something about age, bonus: allows for shifting in ehr without crosswalk)</dt>
@@ -38,9 +38,9 @@ interval = (actual date Y - ref X)
 shifted dates = produce interval, shift dates by interval
 
 ### Method Description
-We declare a random anchor date to be used for all participants. We then assign a specific date field in the patients’ clinical survey data as the reference date. The same reference date field is used for all participants. We then calculate the time duration between the anchor date and the reference date and this value is used as the transform (date shift) for all dates/times for that participant.  
+We declare a random anchor date to be used for all participants. We then assign a specific date field in the patients’ clinical survey data as the reference date. Currently in the below examples we are using the birth date. The same reference date field (birth date) is used for all participants. For each participant we calculate the time duration between the anchor date and the reference date and this value is used as the transform (date shift) for all dates/times for that participant.  
 
-This approach enables a repeatable individual de-identification patient by patient, which could help avoid identity theft when a breach happens. All date/datetimes keep the same level of precision as when originally collected.
+This approach enables a repeatable individual de-identification patient by patient. All date/datetimes keep the same level of precision as when originally collected.
 
 Examples:
 
